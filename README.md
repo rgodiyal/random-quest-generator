@@ -46,7 +46,7 @@ This quest is generated dynamically using the configured quest components and th
 Clone the repository:
 
 ```bash
-git clone <repository-url>
+git clone git@github.com:rgodiyal/random-quest-generator.git
 cd random-quest-generator
 ```
 
