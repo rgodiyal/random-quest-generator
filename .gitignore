@@ -1,0 +1,7 @@
+/vendor/
+
+/.phpunit.result.cache
+
+/database/*.sqlite
+/database/*.sqlite-shm
+/database/*.sqlite-wal

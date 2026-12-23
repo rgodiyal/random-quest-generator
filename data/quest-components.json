@@ -1,0 +1,136 @@
+{
+    "actions": {
+        "collect": {
+            "allowed_targets": ["apples", "iron_ore"]
+        },
+        "defeat": {
+            "allowed_targets": ["wolves", "goblins"]
+        },
+        "gather": {
+            "allowed_targets": ["healing_herbs"]
+        }
+    },
+    "targets": {
+        "apples": {
+            "allowed_locations": ["old_orchard"],
+            "allowed_destinations": ["village_merchant"],
+            "skill": "gathering",
+            "knowledge": 30,
+            "experience": "beginner",
+            "quantity_range": {
+                "min": 5,
+                "max": 15
+            },
+            "reward": {
+                "type": "coins",
+                "amount_range": {
+                    "min": 20,
+                    "max": 50
+                }
+            }
+        },
+        "iron_ore": {
+            "allowed_locations": ["iron_mines"],
+            "allowed_destinations": ["blacksmith"],
+            "skill": "gathering",
+            "knowledge": 50,
+            "experience": "intermediate",
+            "quantity_range": {
+                "min": 5,
+                "max": 10
+            },
+            "reward": {
+                "type": "coins",
+                "amount_range": {
+                    "min": 40,
+                    "max": 80
+                }
+            }
+        },
+        "wolves": {
+            "allowed_locations": ["dark_forest"],
+            "allowed_destinations": ["village_guard"],
+            "skill": "combat",
+            "knowledge": 40,
+            "experience": "beginner",
+            "quantity_range": {
+                "min": 2,
+                "max": 5
+            },
+            "reward": {
+                "type": "coins",
+                "amount_range": {
+                    "min": 50,
+                    "max": 100
+                }
+            }
+        },
+        "goblins": {
+            "allowed_locations": ["goblin_cave"],
+            "allowed_destinations": ["village_guard"],
+            "skill": "combat",
+            "knowledge": 70,
+            "experience": "advanced",
+            "quantity_range": {
+                "min": 3,
+                "max": 7
+            },
+            "reward": {
+                "type": "coins",
+                "amount_range": {
+                    "min": 70,
+                    "max": 120
+                }
+            }
+        },
+        "healing_herbs": {
+            "allowed_locations": ["herbal_meadow"],
+            "allowed_destinations": ["village_alchemist"],
+            "skill": "gathering",
+            "knowledge": 20,
+            "experience": "beginner",
+            "quantity_range": {
+                "min": 5,
+                "max": 20
+            },
+            "reward": {
+                "type": "coins",
+                "amount_range": {
+                    "min": 15,
+                    "max": 40
+                }
+            }
+        }
+    },
+    "locations": {
+        "old_orchard": {
+            "name": "Old Orchard"
+        },
+        "iron_mines": {
+            "name": "Iron Mines"
+        },
+        "dark_forest": {
+            "name": "Dark Forest"
+        },
+        "goblin_cave": {
+            "name": "Goblin Cave"
+        },
+        "herbal_meadow": {
+            "name": "Herbal Meadow"
+        }
+    },
+    "destinations": {
+        "village_merchant": {
+            "name": "Village Merchant"
+        },
+        "blacksmith": {
+            "name": "Blacksmith"
+        },
+        "village_guard": {
+            "name": "Village Guard"
+        },
+        "village_alchemist": {
+            "name": "Village Alchemist"
+        }
+    }
+}

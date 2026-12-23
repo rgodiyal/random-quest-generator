@@ -1,0 +1,21 @@
+{
+    "name": "rahul/random-quest-generator",
+    "description": "A deterministic random quest generator",
+    "type": "project",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Rahul\\RandomQuestGenerator\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Rahul Godiyal",
+            "email": "rgodiyal482@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require-dev": {
+        "phpunit/phpunit": "^13.5"
+    }
+}
