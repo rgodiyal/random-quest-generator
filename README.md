@@ -55,13 +55,13 @@ Install dependencies:
 ```bash
 composer install
 ```
-
 ## Database initialization
 
 Initialize the development database:
 
 ```bash
 php bin/init-database.php
+```
 
 ## Running the demo
 
